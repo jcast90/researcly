@@ -1,0 +1,131 @@
+{
+  "name": "Researcly",
+  "tagline": "Simplify Market Research, Amplify SaaS Success",
+  "description": "Researcly is a SaaS market research assistant designed to streamline data gathering and analysis for SaaS companies. It helps teams quickly understand market trends, competitor landscapes, and customer needs to accelerate growth and innovation.",
+  "domain": "researcly.com",
+  "flags": {
+    "waitlistMode": false,
+    "mvpReady": true
+  },
+  "brand": {
+    "primary": "#f97316",
+    "primaryDark": "#ea580c",
+    "accent": "#ef4444",
+    "gradient": "from-orange-500 to-red-500",
+    "gradientHover": "from-orange-400 to-red-400",
+    "surface": "#0A0A0F",
+    "surfaceLight": "#111118"
+  },
+  "landing": {
+    "headline": "Cut Research Time in Half with Instant SaaS Market Insights",
+    "subheadline": "Researcly automates data collection and analysis tailored for SaaS companies, delivering actionable intelligence on competitors, customers, and trends so you can make faster, smarter decisions.",
+    "painStats": [
+      {
+        "stat": "72%",
+        "label": "of SaaS teams report slow market research delays product launches"
+      },
+      {
+        "stat": "3 weeks",
+        "label": "average time saved using automated research assistants"
+      },
+      {
+        "stat": "$120,000",
+        "label": "annual savings by reducing manual research efforts"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Centralize Data Sources",
+        "desc": "Connect your SaaS data, competitor feeds, and customer feedback in one place."
+      },
+      {
+        "title": "Automate Intelligence Gathering",
+        "desc": "Leverage AI to extract key market trends and competitor moves continuously."
+      },
+      {
+        "title": "Generate Actionable Reports",
+        "desc": "Create tailored insights to guide product, marketing, and sales strategies."
+      }
+    ],
+    "painPoints": [
+      "Research is time-consuming and error-prone",
+      "Difficulty tracking fast-changing SaaS market shifts",
+      "Inability to quickly benchmark competitors",
+      "Lack of centralized, real-time market data",
+      "Manual report creation slows decision-making",
+      "Limited insight into evolving customer needs"
+    ],
+    "pricing": [
+      {
+        "plan": "Essentials",
+        "price": "$49",
+        "period": "/mo",
+        "desc": "Core market research tools for small SaaS teams",
+        "features": [
+          "Data source integrations",
+          "Automated competitor tracking",
+          "Basic insights dashboard",
+          "Email support"
+        ],
+        "highlighted": false
+      },
+      {
+        "plan": "Pro",
+        "price": "$149",
+        "period": "/mo",
+        "desc": "Advanced analytics and custom reporting for growing teams",
+        "features": [
+          "Everything in Essentials",
+          "AI-driven trend detection",
+          "Custom report builder",
+          "Priority support",
+          "API access",
+          "Collaboration tools"
+        ],
+        "highlighted": true
+      },
+      {
+        "plan": "Enterprise",
+        "price": "Custom",
+        "period": "",
+        "desc": "Comprehensive research platform tailored for large organizations",
+        "features": [
+          "Everything in Pro",
+          "Dedicated success manager",
+          "On-premise deployment",
+          "SLA & compliance",
+          "Custom integrations"
+        ],
+        "highlighted": false
+      }
+    ],
+    "finalCta": {
+      "headline": "Accelerate your SaaS growth with Researcly",
+      "subheadline": "Start your free trial and unlock powerful market research automation today."
+    }
+  },
+  "dashboard": {
+    "navItems": [
+      {
+        "label": "Dashboard",
+        "href": "/dashboard",
+        "icon": "LayoutDashboard"
+      },
+      {
+        "label": "Competitors",
+        "href": "/dashboard/feature1",
+        "icon": "Database"
+      },
+      {
+        "label": "Trends",
+        "href": "/dashboard/feature2",
+        "icon": "Zap"
+      },
+      {
+        "label": "Settings",
+        "href": "/dashboard/settings",
+        "icon": "Settings"
+      }
+    ]
+  }
+}
